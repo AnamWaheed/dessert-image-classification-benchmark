@@ -1,4 +1,4 @@
-# Dessert Image Classification Benchmark
+# A Comparative Benchmark of Self-Supervised and Supervised Representation Learning for Fine-Grained Dessert Image Classification
 
 I developed this project to compare supervised and self-supervised deep learning approaches for multi-class dessert image classification.
 
